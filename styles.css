@@ -282,6 +282,11 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--primary); outl
 .hero-fact svg { width: 21px; height: 21px; margin-top: 2px; color: var(--primary); }
 .hero-fact span { display: block; color: var(--quiet); font: 500 12px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; }
 .hero-fact strong { display: block; margin-top: 2px; font: 700 18px var(--display); }
+.deadline-update del,
+.deadline-old { display: block; color: var(--muted); font-size: 0.8em; font-weight: 500; text-decoration-color: var(--rose); text-decoration-thickness: 2px; }
+.deadline-update strong,
+.deadline-new { width: fit-content; margin-top: 6px; padding: 3px 8px; color: #431407; background: #fb923c; border-radius: 5px; box-shadow: inset 0 0 0 1px #fdba74; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.deadline-new-time { width: fit-content; margin-top: 4px !important; padding: 2px 7px; color: #fdba74 !important; background: rgba(251, 146, 60, 0.12); border-radius: 4px; box-shadow: inset 0 0 0 1px rgba(251, 146, 60, 0.3); font-weight: 700; letter-spacing: 0.02em; }
 .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
 @media (min-width: 1000px) {
@@ -535,6 +540,17 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--primary); outl
 :root[data-theme="light"] .policy-card,
 :root[data-theme="light"] .format-card { background: rgba(255, 255, 255, 0.65); }
 :root[data-theme="light"] .date-card-featured { background: #d9edf6; }
+:root[data-theme="light"] .deadline-update strong,
+:root[data-theme="light"] .deadline-new {
+  color: #7c2d12;
+  background: #fed7aa;
+  box-shadow: inset 0 0 0 1px #fb923c;
+}
+:root[data-theme="light"] .deadline-new-time {
+  color: #9a3412 !important;
+  background: #fff1df;
+  box-shadow: inset 0 0 0 1px rgba(234, 88, 12, 0.35);
+}
 :root[data-theme="light"] .schedule-row[data-kind="break"] { background: rgba(18, 107, 145, 0.035); }
 :root[data-theme="light"] .detail-card:hover { background: rgba(255, 255, 255, 0.94); }
 :root[data-theme="light"] .topic-card > span { color: #ffffff; }
