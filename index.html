@@ -7,7 +7,7 @@
   <title>Interpretability for Discovery: NeurIPS 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet" />
   <script>try{document.documentElement.dataset.theme=localStorage.getItem("interp-theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
   <link rel="stylesheet" href="styles.css" />
   <script src="site.js" defer></script>
@@ -121,10 +121,46 @@
         </div>
         -->
         <div class="speaker-grid">
-          <article class="speaker-card"><figure><img src="gasper.png" alt="Portrait of Gašper Beguš" /></figure><h3><a href="https://www.gasperbegus.com/home">Gašper Beguš</a></h3><p>UC Berkeley</p></article>
-          <article class="speaker-card"><figure><img src="katrin_franke.jpg" alt="Portrait of Katrin Franke" /></figure><h3><a href="https://kfranke.com/">Katrin Franke</a></h3><p>Stanford University</p></article>
-          <article class="speaker-card"><figure><img src="nick.jpeg" alt="Portrait of Nicholas Wang" /></figure><h3><a href="https://www.linkedin.com/in/nkwang24/">Nicholas Wang</a></h3><p>Goodfire</p></article>
-          <article class="speaker-card"><figure><img src="john.jpg" alt="Portrait of John F. Wu" /></figure><h3><a href="https://jwuphysics.github.io/">John F. Wu</a></h3><p>Johns Hopkins University</p></article>
+          <article class="speaker-card">
+            <figure><img src="gasper.png" alt="Portrait of Gašper Beguš" /></figure>
+            <div class="speaker-meta"><h3><a href="https://www.gasperbegus.com/home">Gašper Beguš</a></h3><p>UC Berkeley</p></div>
+            <div class="speaker-talk">
+              <span>Talk</span>
+              <h4>Two ways of doing discovery with AI</h4>
+              <h5>Abstract</h5>
+                <p>Two ways of doing scientific discovery with AI are emerging. In more closed systems, such as mathematics, prompt-based science on frontier models largely unavailable to the public are proposing new solutions to long-standing problems, such as the Riemann hypothesis. For more open-ended systems with noisy variables, a bespoke approach can be more effective. In this talk, I outline the methodology for conducting bespoke AI interpretability for scientific discovery which includes building custom-based models and causal interpretability techniques that can lead to new discoveries. I present one of the first cases of AI interpretability leading to a new discovery: with AI interpretability technique and custom-made models that learn language more like human babies, we uncovered a new dimension in sperm whales. These underwater spectral properties are analogous to vowels in human speech.</p>
+            </div>
+          </article>
+          <article class="speaker-card">
+            <figure><img src="katrin_franke.jpg" alt="Portrait of Katrin Franke" /></figure>
+            <div class="speaker-meta"><h3><a href="https://kfranke.com/">Katrin Franke</a></h3><p>Stanford University</p></div>
+            <div class="speaker-talk">
+              <span>Talk</span>
+              <h4>Letting the neural code speak: Automated characterization of monkey visual neurons through human language</h4>
+              <h5>Abstract</h5>
+                <p>What individual neurons encode is a central question in neuroscience. In primary visual cortex, simple mathematical models capture neural selectivity, but no comparable framework exists for higher visual areas. We show that natural language can fill this role. Using digital twins of macaque V1 and V4, deep network models that predict how each neuron responds to any image, we built a closed-loop pipeline that describes in words what drives each neuron, generates new images from that description, and tests them in silico. For most neurons, a short description suffices, ranging from oriented edges in V1 to combinations of form, color, and texture in V4. Images generated from these descriptions drove nearly all V4 neurons to the extremes of their natural-image responses. Language thus provides a lossy but faithful description of neural selectivity. Combining generative models with digital twins enables interpretable, testable descriptions of neural function at scale, a step toward agentic scientific discovery in neuroscience.</p>
+            </div>
+          </article>
+          <article class="speaker-card">
+            <figure><img src="nick.jpeg" alt="Portrait of Nicholas Wang" /></figure>
+            <div class="speaker-meta"><h3><a href="https://www.linkedin.com/in/nkwang24/">Nicholas Wang</a></h3><p>Goodfire</p></div>
+            <div class="speaker-talk">
+              <span>Talk</span>
+              <h4>Biomedical Discovery Through Model Interpretability</h4>
+              <h5>Abstract</h5>
+                <p>What can we discover about biology by understanding what AI models have learned? A model’s prediction can depend on details as specific as the length of a DNA fragment in blood, a single nucleotide in a genomic sequence, or the position of a single amino acid in a protein. Once we identify such a signal, what does it suggest we should measure or test? This talk will cover a few examples of recent work exploring how we can identify the features that biological models use, trace how those features shape predictions and hypotheses, and test what they tell us about disease and biology.</p>
+            </div>
+          </article>
+          <article class="speaker-card">
+            <figure><img src="john.jpg" alt="Portrait of John F. Wu" /></figure>
+            <div class="speaker-meta"><h3><a href="https://jwuphysics.github.io/">John F. Wu</a></h3><p>Space Telescope Science Institute + Johns Hopkins University</p></div>
+            <div class="speaker-talk">
+              <span>Talk</span>
+              <h4>Manifolds and Mechanisms in Astrophysics</h4>
+              <h5>Abstract</h5>
+                <p>Galaxies are shaped by complex and competing astrophysical processes over billions of years, yet they can be described surprisingly well with just a few numbers. Neural networks can learn the tight mapping between galaxy appearances (images) and their physical properties, and recently, interpretability tools have helped us unpack what's really going on. But what we found was simpler than expected! In this talk, I will trace what these models trained on galaxies seem to be doing, and consider a more general question for scientific interpretability: when do we need circuits anyway?</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -133,18 +169,29 @@
       <div class="container">
         <div class="section-heading">
           <div><p class="section-kicker">December 12 · Atlanta</p><h2>Workshop Timetable</h2></div>
-          <p>Talk titles will be added soon.</p>
+          <p>Invited and spotlight talks throughout the day.</p>
         </div>
         <div class="schedule-list">
           <article class="schedule-row"><time class="schedule-time">09:00–09:10</time><div><h3>Welcome and opening remarks</h3><p>Workshop organizers</p></div><span class="schedule-tag">Intro</span></article>
-          <article class="schedule-row" data-kind="talk"><time class="schedule-time">09:10–09:40</time><div><h3>Invited talk 1</h3><p>Title forthcoming</p></div><span class="schedule-tag">Talk</span></article>
-          <article class="schedule-row" data-kind="talk"><time class="schedule-time">09:40–10:10</time><div><h3>Invited talk 2</h3><p>Title forthcoming</p></div><span class="schedule-tag">Talk</span></article>
+          <article class="schedule-row" data-kind="talk"><time class="schedule-time">09:10–09:40</time><div><h3>John F. Wu</h3><p>Manifolds and Mechanisms in Astrophysics</p></div><span class="schedule-tag">Talk</span></article>
+          <article class="schedule-row" data-kind="talk"><time class="schedule-time">09:40–10:10</time><div><h3>Nicholas Wang</h3><p>Biomedical Discovery Through Model Interpretability</p></div><span class="schedule-tag">Talk</span></article>
           <article class="schedule-row" data-kind="break"><time class="schedule-time">10:10–10:30</time><div><h3>Coffee</h3><p>Intermission</p></div><span class="schedule-tag">Break</span></article>
-          <article class="schedule-row"><time class="schedule-time">10:30–11:00</time><div><h3>Spotlight talks</h3><p>Selected authors</p></div><span class="schedule-tag">Spotlight</span></article>
+          <article class="schedule-row" data-kind="spotlight">
+            <time class="schedule-time">10:30–11:00</time>
+            <div>
+              <h3>Spotlight paper talks</h3>
+              <ul class="spotlight-program">
+                <li><a href="papers.html#spotlight-logic">Position: Mechanistic Interpretability Needs a Logic of Inference</a></li>
+                <li><a href="papers.html#spotlight-astronomy">A Mechanistic Interpretability Study of an Astronomy Foundation Model</a></li>
+                <li><a href="papers.html#spotlight-boltz">Probing and steering biology across Boltz-1</a></li>
+              </ul>
+            </div>
+            <span class="schedule-tag">Spotlight</span>
+          </article>
           <article class="schedule-row" data-kind="poster"><time class="schedule-time">11:00–12:00</time><div><h3>Poster session 1</h3><p>Accepted papers</p></div><span class="schedule-tag">Posters</span></article>
           <article class="schedule-row" data-kind="break"><time class="schedule-time">12:00–13:30</time><div><h3>Lunch</h3><p>Intermission</p></div><span class="schedule-tag">Break</span></article>
-          <article class="schedule-row" data-kind="talk"><time class="schedule-time">13:30–14:00</time><div><h3>Invited talk 3</h3><p>Title forthcoming</p></div><span class="schedule-tag">Talk</span></article>
-          <article class="schedule-row" data-kind="talk"><time class="schedule-time">14:00–14:30</time><div><h3>Invited talk 4</h3><p>Title forthcoming</p></div><span class="schedule-tag">Talk</span></article>
+          <article class="schedule-row" data-kind="talk"><time class="schedule-time">13:30–14:00</time><div><h3>Katrin Franke</h3><p>Letting the neural code speak: Automated characterization of monkey visual neurons through human language</p></div><span class="schedule-tag">Talk</span></article>
+          <article class="schedule-row" data-kind="talk"><time class="schedule-time">14:00–14:30</time><div><h3>Gašper Beguš</h3><p>Two ways of doing discovery with AI</p></div><span class="schedule-tag">Talk</span></article>
           <article class="schedule-row" data-kind="poster"><time class="schedule-time">14:30–15:30</time><div><h3>Poster session 2</h3><p>Accepted papers</p></div><span class="schedule-tag">Posters</span></article>
           <article class="schedule-row" data-kind="break"><time class="schedule-time">15:30–16:00</time><div><h3>Coffee</h3><p>Intermission</p></div><span class="schedule-tag">Break</span></article>
           <article class="schedule-row"><time class="schedule-time">16:00–16:50</time><div><h3>Panel discussion</h3><p>Interpretability for scientific discovery</p></div><span class="schedule-tag">Panel</span></article>

@@ -322,18 +322,25 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--primary); outl
 .date-card-featured { background: #0d4f6d; border-color: rgba(125, 211, 252, 0.34); }
 .date-card-featured strong { color: var(--primary); }
 
-.speaker-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 44px 26px; }
+.speaker-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .speaker-announcement { min-height: 250px; display: grid; place-items: center; padding: 36px; text-align: center; border-radius: 24px; }
 .speaker-announcement span { display: block; margin-bottom: 12px; color: var(--primary); font: 700 12px var(--mono); letter-spacing: 0.09em; text-transform: uppercase; }
 .speaker-announcement h3 { margin-bottom: 8px; font-size: clamp(30px, 4vw, 42px); letter-spacing: -0.035em; }
 .speaker-announcement p { margin: 0; color: var(--muted); font-size: 17px; }
-.speaker-card figure { position: relative; aspect-ratio: 4 / 5; margin-bottom: 16px; overflow: hidden; background: var(--surface-high); border: 1px solid var(--line); border-radius: 15px; }
+.speaker-card { display: grid; grid-template-columns: 112px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 18px; align-content: start; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; }
+.speaker-card figure { grid-column: 1; grid-row: 1; position: relative; aspect-ratio: 4 / 5; margin: 0; overflow: hidden; background: var(--surface-high); border: 1px solid var(--line); border-radius: 12px; }
 .speaker-card img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 24%; transition: transform 700ms var(--ease), opacity 400ms ease; }
 .speaker-card img.been-photo { object-position: 36% 24%; }
 .speaker-card:hover img { transform: scale(1.035); }
+.speaker-meta { grid-column: 2; grid-row: 1; align-self: center; }
 .speaker-card h3 { margin-bottom: 2px; font-size: 21px; }
 .speaker-card h3 a:hover { color: var(--primary); }
-.speaker-card p { margin: 0; color: var(--primary); font: 600 14px/1.5 var(--mono); letter-spacing: 0.045em; text-transform: uppercase; }
+.speaker-meta p { margin: 0; color: var(--primary); font: 600 14px/1.5 var(--mono); letter-spacing: 0.045em; text-transform: uppercase; }
+.speaker-talk { grid-column: 1 / -1; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.speaker-talk > span { display: block; margin-bottom: 8px; color: var(--muted); font: 600 11px var(--mono); letter-spacing: 0.09em; text-transform: uppercase; }
+.speaker-talk h4 { margin: 0 0 18px; font: 600 20px/1.3 var(--display); text-wrap: pretty; }
+.speaker-talk h5 { margin: 0 0 8px; color: var(--muted); font: 600 11px/1.5 var(--mono); letter-spacing: 0.09em; text-transform: uppercase; }
+.speaker-talk p { margin: 0; color: color-mix(in srgb, var(--muted) 72%, var(--text)); font: 300 15px/1.75 var(--body); letter-spacing: 0.005em; text-transform: none; }
 
 .organizer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 46px 28px; }
 .organizer-card { text-align: center; }
@@ -385,7 +392,13 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--primary); outl
 .schedule-time { color: var(--muted); font: 600 12px var(--mono); letter-spacing: 0.045em; }
 .schedule-row h3 { margin-bottom: 3px; font-size: 17px; }
 .schedule-row p { margin: 0; color: var(--quiet); font-size: 12px; }
+.spotlight-program { display: grid; gap: 8px; margin: 12px 0 0; padding: 0; list-style: none; }
+.spotlight-program li { padding-left: 14px; border-left: 2px solid var(--line-blue); color: var(--muted); font-size: 14px; line-height: 1.45; }
+.spotlight-program a:hover { color: var(--primary); text-decoration: underline; }
+.schedule-row[data-kind="spotlight"] h3 { color: var(--violet); }
+.schedule-row[data-kind="spotlight"] .schedule-tag { color: var(--violet); background: rgba(200, 160, 240, 0.09); border-color: rgba(200, 160, 240, 0.22); }
 .schedule-row[data-kind="talk"] h3 { color: var(--primary); }
+.schedule-row[data-kind="talk"] p { color: var(--primary); font-size: 14px; line-height: 1.45; }
 .schedule-row[data-kind="poster"] h3 { color: var(--violet); }
 .schedule-tag { padding: 6px 10px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; font: 600 12px var(--mono); letter-spacing: 0.07em; text-transform: uppercase; }
 .schedule-row[data-kind="talk"] .schedule-tag { color: var(--primary); background: var(--primary-soft); border-color: var(--line-blue); }
@@ -540,7 +553,6 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--primary); outl
   .mobile-menu { display: block; }
   .hero-grid { grid-template-columns: 1fr; }
   .date-grid, .detail-grid { grid-template-columns: 1fr 1fr; }
-  .speaker-grid { grid-template-columns: repeat(2, 1fr); }
   .organizer-grid { grid-template-columns: repeat(2, 1fr); }
   .content-grid { grid-template-columns: 1fr; }
   .content-sidebar { position: static; grid-template-columns: repeat(2, 1fr); }
@@ -557,6 +569,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--primary); outl
   .hero-facts { display: grid; grid-template-columns: 1fr; gap: 16px; }
   .section-heading, .footer-grid { align-items: flex-start; flex-direction: column; }
   .frontier-grid, .date-grid, .detail-grid, .content-sidebar, .format-summary, .policy-grid { grid-template-columns: 1fr; }
+  .speaker-grid { grid-template-columns: 1fr; }
   .frontier-title { min-height: 210px; }
   .schedule-row { grid-template-columns: 1fr auto; gap: 9px 16px; padding: 18px 4px; }
   .schedule-time { grid-column: 1; }
@@ -569,9 +582,9 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--primary); outl
 @media (max-width: 480px) {
   .brand { font-size: 18px; }
   .hero-actions .button { width: 100%; }
-  .speaker-grid { grid-template-columns: 1fr; }
   .organizer-grid { grid-template-columns: 1fr 1fr; gap-inline: 14px; }
-  .speaker-card figure { aspect-ratio: 4 / 4.5; }
+  .speaker-card { grid-template-columns: 96px minmax(0, 1fr); gap: 0 14px; padding: 18px; }
+  .speaker-card h3 { font-size: 19px; }
   .sponsor-card strong { font-size: 25px; }
 }
 
@@ -606,6 +619,7 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--primary); outl
 .paper-list h3 { margin-bottom: 6px; font-size: 18px; line-height: 1.35; }
 .paper-list p { margin: 0; color: var(--muted); font-size: 14px; }
 .paper-spotlight { background: rgba(200, 160, 240, 0.05); }
+[id^="spotlight-"] { scroll-margin-top: 110px; }
 .paper-spotlight h3 { color: var(--violet); }
 .paper-tag { padding: 6px 10px; color: var(--violet); background: rgba(200, 160, 240, 0.09); border: 1px solid rgba(200, 160, 240, 0.22); border-radius: 999px; font: 600 12px var(--mono); letter-spacing: 0.07em; text-transform: uppercase; white-space: nowrap; }
 :root[data-theme="light"] .paper-spotlight { background: rgba(124, 77, 184, 0.05); }
