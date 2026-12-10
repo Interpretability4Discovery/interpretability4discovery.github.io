@@ -1026,6 +1026,19 @@
 .reveal, .reveal h1, .reveal h2, .reveal h3 { font-family: 'DM Sans', system-ui, sans-serif; }
 .reveal .slides .deck-title { max-width: none; font-size: 86px; white-space: normal; line-height: 1.04; letter-spacing: -.045em; text-align: left; }
 .deck-subtitle { color: var(--text-mid); font-size: 33px; margin: 36px 0 0; font-weight: 500; }
+.deck-organizers { width: min(1548px, 100%); margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border-mid); }
+.deck-organizers-label { margin: 0 0 18px; color: var(--green); font-size: 17px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+.deck-organizers ul { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.deck-organizers li { min-width: 0; }
+.deck-organizer { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 8px 4px; color: var(--text); text-align: center; text-decoration: none; transition: color .2s ease, transform .2s ease; }
+.deck-organizer:hover, .deck-organizer:focus-visible { color: var(--green); transform: translateY(-3px); }
+.deck-organizer img { display: block; width: 80px; height: 80px; border-radius: 50%; object-fit: cover; object-position: center 25%; }
+.deck-organizer span { font-size: 20px; font-weight: 600; line-height: 1.2; }
+.deck-sponsor { position: absolute; right: var(--slide-pad-x); bottom: 54px; left: var(--slide-pad-x); display: flex; align-items: center; justify-content: flex-end; gap: 14px; padding-top: 16px; border-top: 1px solid var(--border-mid); }
+.deck-sponsor > span { color: var(--text-mid); font-size: 17px; font-weight: 500; }
+.deck-sponsor a { display: inline-flex; align-items: center; text-decoration: none; }
+.deck-sponsor a:hover, .deck-sponsor a:focus-visible { opacity: .75; }
+.deck-sponsor img { display: block; width: 220px; height: auto; mix-blend-mode: multiply; }
 .deck-heading { margin-bottom: 26px; max-width: none; letter-spacing: -.035em; }
 .deck-caption { color: var(--text-mid); font-size: 25px; margin: 0 0 26px; }
 .deck-stats, .deck-cards { display: grid; gap: 28px; }
@@ -1062,6 +1075,18 @@
 <section data-title="An Overview of Interpretability4Discovery Workshop Accepted Papers">
 <h1 class="deck-title">An Overview of Interpretability4Discovery Workshop Accepted Papers</h1>
 <p class="deck-subtitle">NeurIPS 2026 · Interpretability for Discovery</p>
+<div class="deck-organizers" aria-label="Workshop organizers">
+<p class="deck-organizers-label">Workshop organizers</p>
+<ul>
+<li><a class="deck-organizer" href="https://elena-baixy.github.io/" target="_blank" rel="noopener noreferrer"><img src="xiaoyan_bai.jpg" alt="Portrait of Xiaoyan Bai" width="80" height="80"><span>Xiaoyan Bai</span></a></li>
+<li><a class="deck-organizer" href="https://belinkov.com" target="_blank" rel="noopener noreferrer"><img src="Interpretability for Discovery_ Workshop Poster_files/prof_pic.jpg" alt="Portrait of Yonatan Belinkov" width="80" height="80"><span>Yonatan Belinkov</span></a></li>
+<li><a class="deck-organizer" href="https://ekdeepslubana.github.io/" target="_blank" rel="noopener noreferrer"><img src="Interpretability for Discovery_ Workshop Poster_files/ekdeep.jpeg" alt="Portrait of Ekdeep Singh Lubana" width="80" height="80"><span>Ekdeep Singh Lubana</span></a></li>
+<li><a class="deck-organizer" href="https://yaniv.nikankin.com" target="_blank" rel="noopener noreferrer"><img src="Interpretability for Discovery_ Workshop Poster_files/me.jpg" alt="Portrait of Yaniv Nikankin" width="80" height="80"><span>Yaniv Nikankin</span></a></li>
+<li><a class="deck-organizer" href="https://chenhaot.com" target="_blank" rel="noopener noreferrer"><img src="Interpretability for Discovery_ Workshop Poster_files/web_circle_small.jpg" alt="Portrait of Chenhao Tan" width="80" height="80"><span>Chenhao Tan</span></a></li>
+<li><a class="deck-organizer" href="https://amirtha255.github.io/" target="_blank" rel="noopener noreferrer"><img src="IMG_2611.jpg" alt="Portrait of Amirtha Varshini A S" width="80" height="80"><span>Amirtha Varshini A S</span></a></li>
+</ul>
+</div>
+<div class="deck-sponsor"><span>Sponsored by</span><a href="https://www.goodfire.ai/" target="_blank" rel="noopener noreferrer"><img src="goodfire-wordmark.jpg" alt="Goodfire"></a></div>
 <aside class="notes">This is a snapshot of the accepted program. The charts use editorial coding. Papers can count toward multiple study subjects, model inputs, and outcomes.</aside>
 </section>
 <section data-title="What subjects do the papers investigate?">
