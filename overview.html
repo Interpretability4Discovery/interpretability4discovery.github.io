@@ -1021,14 +1021,14 @@
 
 
 .reveal, .reveal h1, .reveal h2, .reveal h3 { font-family: 'DM Sans', system-ui, sans-serif; }
-.reveal .slides .deck-title { max-width: 18ch; font-size: 96px; white-space: normal; line-height: 1.04; text-align: left; }
+.reveal .slides .deck-title { max-width: none; font-size: 86px; white-space: normal; line-height: 1.04; text-align: left; }
 .deck-subtitle { color: var(--text-mid); font-size: 33px; margin: 36px 0 0; }
-.deck-heading { margin-bottom: 26px; max-width: 27ch; }
+.deck-heading { margin-bottom: 26px; max-width: none; }
 .deck-caption { color: var(--text-mid); font-size: 25px; margin: 0 0 26px; }
 .deck-stats, .deck-cards { display: grid; gap: 28px; }
 .deck-stats { grid-template-columns: repeat(3, 1fr); }
 .deck-cards { grid-template-columns: repeat(2, 1fr); }
-.deck-card { background: var(--surface); padding: 30px 38px; border-top: 5px solid var(--green); }
+.deck-card { background: var(--surface); padding: 30px 38px; border: 1px solid var(--border); border-radius: 6px; }
 .deck-card p { font-size: 31px; line-height: 1.35; margin: 18px 0 0; }
 .deck-card h3 { font-size: 36px; }
 .deck-stat { font-size: 100px; color: var(--green); line-height: 1; font-weight: 700; }
@@ -1052,16 +1052,8 @@
 <p class="deck-subtitle">NeurIPS 2026 · Interpretability for Discovery</p>
 <aside class="notes">This is a snapshot of the accepted program. The charts use editorial coding. Papers can count toward multiple study subjects, model inputs, and outcomes.</aside>
 </section>
-<section data-title="80 accepted papers">
-<h2 class="deck-heading">80 accepted papers</h2>
-<p class="deck-caption">The workshop program</p>
-<div class="deck-stat">80</div>
-<p class="deck-source"><a href="https://interpretability4discovery.github.io/papers.html">Workshop roster</a></p>
-<aside class="notes">The spotlights are the AION-1 astronomy study and Mechanist. The workshop roster lists all 80 papers across two poster sessions.</aside>
-</section>
 <section data-title="What subjects do the papers investigate?">
 <h2 class="deck-heading">What subjects do the papers investigate?</h2>
-<p class="deck-caption">Subjects of the analysis. A paper can count toward more than one subject.</p>
 <figure class="deck-plot"><ul class="deck-bars" aria-label="Paper counts">
 <li><span>AI and machine learning</span><span class="deck-bar-track" aria-hidden="true"><span class="deck-bar-fill" style="width:85.00%"></span></span><strong>34</strong></li>
 <li><span>Molecular and cellular biology</span><span class="deck-bar-track" aria-hidden="true"><span class="deck-bar-fill" style="width:55.00%"></span></span><strong>22</strong></li>
@@ -1079,7 +1071,6 @@
 </section>
 <section data-title="What kinds of inputs do the models use?">
 <h2 class="deck-heading">What kinds of inputs do the models use?</h2>
-<p class="deck-caption">Model inputs in the studied settings. A multimodal paper can also count under its individual inputs.</p>
 <figure class="deck-plot"><ul class="deck-bars" aria-label="Paper counts">
 <li><span>Protein, DNA, and molecular representations</span><span class="deck-bar-track" aria-hidden="true"><span class="deck-bar-fill" style="width:85.00%"></span></span><strong>17</strong></li>
 <li><span>Time series and trajectories</span><span class="deck-bar-track" aria-hidden="true"><span class="deck-bar-fill" style="width:85.00%"></span></span><strong>17</strong></li>
@@ -1094,7 +1085,6 @@
 </section>
 <section data-title="What methods are represented?">
 <h2 class="deck-heading">What methods are represented?</h2>
-<p class="deck-caption">Number of papers using or empirically evaluating each method. Papers can count in multiple bars.</p>
 <figure class="deck-plot"><ul class="deck-bars" aria-label="Paper counts"><li><span>Probes and representation comparisons</span><span class="deck-bar-track" aria-hidden="true"><span class="deck-bar-fill" style="width:94.00%"></span></span><strong>47</strong></li>
 <li><span>Meta-research and evaluation audits</span><span class="deck-bar-track" aria-hidden="true"><span class="deck-bar-fill" style="width:54.00%"></span></span><strong>27</strong></li>
 <li><span>Ablation, patching, and circuit analysis</span><span class="deck-bar-track" aria-hidden="true"><span class="deck-bar-fill" style="width:52.00%"></span></span><strong>26</strong></li>
@@ -1110,7 +1100,6 @@
 </section>
 <section data-title="What did the papers find?">
 <h2 class="deck-heading">What did the papers find?</h2>
-<p class="deck-caption">Reported contributions. A paper can appear in several bars.</p>
 <figure class="deck-plot"><ul class="deck-bars" aria-label="Paper counts">
 <li><span>Finding about model behavior</span><span class="deck-bar-track" aria-hidden="true"><span class="deck-bar-fill" style="width:85.00%"></span></span><strong>51</strong></li>
 <li><span>Negative result or limitation</span><span class="deck-bar-track" aria-hidden="true"><span class="deck-bar-fill" style="width:63.33%"></span></span><strong>38</strong></li>
@@ -1133,7 +1122,7 @@
 </section>
 <section data-title="A result can replicate and still be an artifact">
 <h2 class="deck-heading">A result can replicate and still be an artifact</h2>
-<div class="deck-cards"><div class="deck-card"><h3>Search can give a result a head start</h3><p>One intervention looked convincing until the comparison got the same number of chances to find a strong result.</p></div><div class="deck-card"><h3>The score can answer the wrong question</h3><p>A layer effect replicated across language models. It reversed when the researchers excluded whitespace from the score.</p></div></div>
+<div class="deck-cards"><div class="deck-card"><h3>Search can give a result a head start</h3><p>One intervention looked convincing until the comparison got the same number of chances to find a strong result.</p></div><div class="deck-card"><h3>The score can answer the wrong question</h3><p>A layer effect replicated across language models. It reversed when the researchers stopped counting predictions of spaces and line breaks.</p></div></div>
 <p class="deck-source"><a href="https://openreview.net/forum?id=sIUZNFXIUn">The Intervention Lottery: Search-Matched Nulls for Reliable Discovery from Protein-Model Steering</a> · <a href="https://openreview.net/forum?id=mOjzm8ppWG">Target-Token Asymmetry Can Masquerade as Depth Specialization</a></p>
 <aside class="notes">The first result illustrates a selection effect. A fair comparison repeats the same search. The second compares math problems with encyclopedia text. The aggregate difference replicated, but whitespace drove its sign. The problem is what the score measures, even if it is stable across models.</aside>
 </section>
